@@ -1,0 +1,1 @@
+"""Auto Publish module."""

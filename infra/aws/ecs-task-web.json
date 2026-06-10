@@ -1,0 +1,18 @@
+{
+  "family": "ai-store-growth-web",
+  "networkMode": "awsvpc",
+  "requiresCompatibilities": ["FARGATE"],
+  "cpu": "512",
+  "memory": "1024",
+  "containerDefinitions": [
+    {
+      "name": "web",
+      "image": "<account>.dkr.ecr.<region>.amazonaws.com/ai-store-growth-web:latest",
+      "essential": true,
+      "portMappings": [{ "containerPort": 3000, "protocol": "tcp" }],
+      "environment": [
+        { "name": "NEXT_PUBLIC_API_BASE_URL", "value": "https://api.example.com/api/v1" }
+      ]
+    }
+  ]
+}

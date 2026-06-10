@@ -1,0 +1,9 @@
+{
+  "name": "ai-store-growth-agent",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node demo-server.js",
+    "build": "npm --prefix apps/web run build"
+  }
+}
